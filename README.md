@@ -1,6 +1,6 @@
 # Atmos
 
-Private couples app with encrypted chat, snaps, games, notes, shared music, and a PostgreSQL-backed Node API.
+ app with encrypted chat, snaps, games, notes, shared music, and a PostgreSQL-backed Node API.
 
 ## Stack
 
